@@ -81,6 +81,15 @@
     text-shadow: -1px 0 hsl(var(--primary));
     animation: glitch-fx 200ms cubic-bezier(.25, .46, .45, .94) reverse both infinite;
   }
+
+  .tech-logo {
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+
+  .tech-logo:hover {
+    transform: scale(1.1) rotate(5deg) skew(-5deg);
+    filter: invert(1) brightness(1.5);
+  }
 }
 
 @keyframes glitch-fx {

@@ -7,12 +7,14 @@ import { Experience } from "@/components/sections/experience";
 import { Education } from "@/components/sections/education";
 import { Certifications } from "@/components/sections/certifications";
 import { Achievements } from "@/components/sections/achievements";
+import { BackgroundLogos } from "@/components/ui/background-logos";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen bg-background text-foreground overflow-x-hidden">
+      <BackgroundLogos />
       <CursorFollower />
-      <div className="container mx-auto p-4 md:p-8 max-w-4xl">
+      <div className="container mx-auto p-4 md:p-8 max-w-4xl relative z-10">
         <div className="flex flex-col gap-16 md:gap-24 py-12 md:py-20">
           <Hero heroData={data.hero} profileData={data.profile} />
           <Skills skillsData={data.skills} />
